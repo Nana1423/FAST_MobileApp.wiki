@@ -11,5 +11,4 @@ Es necesario que el software cuente con las siguientes características:
 7. Un vendedor podrá agregar diferentes categorías a su menú.
 8. Un vendedor podrá añadir múltiples cantidades de productos.
 9. Un vendedor podrá incluir combos o productos compuestos.
-10. Un vendedor debe tener acceso a una comanda donde pueda visualizar el estado de sus ordenes.
-11. Un vendedor podrá aceptar o rechazar un ordene.
+10. Un vendedor podrá aceptar o rechazar un ordene.
