@@ -1,2 +1,3 @@
 ## Diagrama de Clases
-![Diagrama de Clases FAST](https://github.com/Nana1423/FAST_MobileApp/assets/103607877/a1310e35-ae0b-4eaa-bcd8-de8bc44561ab)
+![Diagrama de clases fast v3](https://github.com/Nana1423/FAST_MobileApp/assets/103607877/39e5f480-8097-4344-8857-aed9474384b9)
+
